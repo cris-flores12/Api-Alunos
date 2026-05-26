@@ -9,5 +9,5 @@ app.get('/', (req, res) => {
 });
 
 app.listen(3000, () => {
-    console.log('servidor 1 rodando em https://localhost.3000')
+    console.log('servidor  rodando em https://localhost.3000')
 });
